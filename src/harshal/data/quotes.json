@@ -1,0 +1,142 @@
+[
+  {
+    "quote": "The happiness of your life depends upon the quality of your thoughts.",
+    "author": "Marcus Aurelius",
+    "category": "stoic"
+  },
+  {
+    "quote": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "category": "stoic"
+  },
+  {
+    "quote": "It is not that we have a short time to live, but that we waste a lot of it.",
+    "author": "Seneca",
+    "category": "stoic"
+  },
+  {
+    "quote": "Wealth consists not in having great possessions, but in having few wants.",
+    "author": "Epictetus",
+    "category": "stoic"
+  },
+  {
+    "quote": "If it is not right do not do it; if it is not true do not say it.",
+    "author": "Marcus Aurelius",
+    "category": "stoic"
+  },
+  {
+    "quote": "You have power over your mind - not outside events. Realize this, and you will find strength.",
+    "author": "Marcus Aurelius",
+    "category": "stoic"
+  },
+  {
+    "quote": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "category": "motivational"
+  },
+  {
+    "quote": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "category": "motivational"
+  },
+  {
+    "quote": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt",
+    "category": "motivational"
+  },
+  {
+    "quote": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "category": "motivational"
+  },
+  {
+    "quote": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "category": "motivational"
+  },
+  {
+    "quote": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "category": "motivational"
+  },
+  {
+    "quote": "Programs must be written for people to read, and only incidentally for machines to execute.",
+    "author": "Harold Abelson",
+    "category": "programming"
+  },
+  {
+    "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "author": "Martin Fowler",
+    "category": "programming"
+  },
+  {
+    "quote": "First, solve the problem. Then, write the code.",
+    "author": "John Johnson",
+    "category": "programming"
+  },
+  {
+    "quote": "Talk is cheap. Show me the code.",
+    "author": "Linus Torvalds",
+    "category": "programming"
+  },
+  {
+    "quote": "The most disastrous thing that you can ever learn is your first programming language.",
+    "author": "Alan Kay",
+    "category": "programming"
+  },
+  {
+    "quote": "Simplicity is the soul of efficiency.",
+    "author": "Austin Freeman",
+    "category": "programming"
+  },
+  {
+    "quote": "Before software can be reusable it first has to be usable.",
+    "author": "Ralph Johnson",
+    "category": "programming"
+  },
+  {
+    "quote": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck",
+    "category": "programming"
+  },
+  {
+    "quote": "There are two ways to write error-free programs; only the third one works.",
+    "author": "Alan J. Perlis",
+    "category": "programming"
+  },
+  {
+    "quote": "A computer once beat me at chess, but it was no match for me at kick boxing.",
+    "author": "Emo Philips",
+    "category": "humorous"
+  },
+  {
+    "quote": "I told my doctor that I broke my arm in two places. He told me to stop going to those places.",
+    "author": "Tommy Cooper",
+    "category": "dad joke"
+  },
+  {
+    "quote": "Why do we tell actors to 'break a leg'? Because every play has a cast.",
+    "author": "Unknown",
+    "category": "dad joke"
+  },
+  {
+    "quote": "I'm reading a book on anti-gravity. I just can't put it down.",
+    "author": "Unknown",
+    "category": "dad joke"
+  },
+  {
+    "quote": "I'm not lazy, I'm just on energy-saving mode.",
+    "author": "Unknown",
+    "category": "humorous"
+  },
+  {
+    "quote": "My fake plants died because I did not pretend to water them.",
+    "author": "Mitch Hedberg",
+    "category": "humorous"
+  },
+  {
+    "quote": "The safe way to double your money is to fold it over once and put it in your pocket.",
+    "author": "Kin Hubbard",
+    "category": "humorous"
+  }
+]

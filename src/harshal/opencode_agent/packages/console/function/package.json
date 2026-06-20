@@ -1,0 +1,29 @@
+{
+  "name": "@harshal-ai/console-function",
+  "version": "1.17.8",
+  "$schema": "https://json.schemastore.org/package.json",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsgo --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20251008.0",
+    "@tsconfig/node22": "22.0.2",
+    "@types/node": "24.12.2",
+    "openai": "5.11.0",
+    "typescript": "5.8.2",
+    "@typescript/native-preview": "7.0.0-dev.20251207.1"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "3.0.82",
+    "@ai-sdk/openai": "3.0.48",
+    "@ai-sdk/openai-compatible": "2.0.37",
+    "@harshal-ai/console-core": "workspace:*",
+    "@harshal-ai/console-resource": "workspace:*",
+    "@openauthjs/openauth": "0.0.0-20250322224806",
+    "ai": "6.0.168",
+    "zod": "4.1.8"
+  }
+}

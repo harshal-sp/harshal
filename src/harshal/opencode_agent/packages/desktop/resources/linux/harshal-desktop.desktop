@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Harshal
+Exec=/opt/Harshal/ai.harshal.desktop %U
+Terminal=false
+Type=Application
+Icon=ai.harshal.desktop
+StartupWMClass=ai.harshal.desktop
+NoDisplay=true
+Comment=Open source AI coding agent
+Categories=Development;

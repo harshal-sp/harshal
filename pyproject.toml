@@ -1,0 +1,86 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "harshal"
+version = "2.1.0"
+description = "AI-powered Terminal Productivity Companion with Glow Notes + LazyVim IDE"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Harshal", email = "your@email.com"}
+]
+keywords = ["cli", "terminal", "ai", "productivity", "tui", "rich", "typer", "glow", "notes", "lazyvim", "neovim", "ide"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Topic :: Utilities",
+    "Topic :: Terminals",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "typer[all]>=0.15",
+    "rich>=14.0",
+    "platformdirs>=4.0",
+    "prompt-toolkit>=3.0",
+    "textual>=0.75.0",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+"Homepage" = "https://harshalcli.vercel.app"
+"Bug Tracker" = "https://github.com/harshal0704/harshal/issues"
+"Source" = "https://github.com/harshal0704/harshal"
+"Documentation" = "https://harshalcli.vercel.app"
+
+[project.optional-dependencies]
+ai = [
+    "litellm>=1.40",
+]
+system = [
+    "psutil>=6.0",
+    "pyperclip>=1.9",
+]
+notifications = [
+    "chime>=0.7",
+]
+full = [
+    "harshal[ai,system,notifications]",
+]
+
+[project.scripts]
+harshal = "harshal.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/harshal"]
+exclude = [
+    "src/harshal/opencode_agent/node_modules",
+    "src/harshal/opencode_agent/**/node_modules",
+    "src/harshal/opencode_agent/packages/*/src",
+    "src/harshal/opencode_agent/packages/*/test",
+    "src/harshal/opencode_agent/packages/*/script",
+    "src/harshal/opencode_agent/packages/harshal/src",
+    "src/harshal/opencode_agent/packages/harshal/test",
+    "src/harshal/opencode_agent/packages/harshal/script",
+]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/harshal/**/*.py",
+    "src/harshal/**/*.json",
+    "src/harshal/**/*.toml",
+    "src/harshal/**/*.tcss",
+    "src/harshal/**/*.lua",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml"
+]
